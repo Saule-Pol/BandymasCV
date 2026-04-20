@@ -1,9 +1,10 @@
+import frog from '../../images/frog.jpg'
 function Home() {
   return (
     <div className="home">
       <div className="home-image">
         <img
-  src="images/frog.jpg"
+  src={frog}
   alt="Photo"
 />
       </div>
